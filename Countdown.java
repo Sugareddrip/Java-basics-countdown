@@ -17,7 +17,8 @@ public class Countdown {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        // TODO code application logic here
+        // Countdown Program
+        
         Scanner in = new Scanner(System.in);
 
         System.out.println("Contdown from:");
